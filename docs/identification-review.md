@@ -1,0 +1,2 @@
+# Review
+No SDG designation asserted; classroom use alone does not establish impact. WCAG and SBI-SC badges withheld pending accessibility and production QA. No OER license assumed. Hero original generated vector-style raster illustration; approval pending. No user photo is persisted. P101 analytics on homepage only, registration pending. All database security checks for P154 itself N/A (no backend).
